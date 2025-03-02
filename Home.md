@@ -45,14 +45,29 @@ To narrow it to specific useful section we need to include that as options. e.g.
 >apropos -s 1,8 director
 ![image](https://github.com/user-attachments/assets/7ef45dde-45ab-4820-bec1-732edd6aafa0)
 
-* Autocompletion and double tab after a command to get some options (not all inclusive)
+* Autocompletion and double tab after a command to get some options (longaname, folder, file etc. not all inclusive)
 >systemc tab
 >systemctl
 >systemctl tab tab
 ![image](https://github.com/user-attachments/assets/991f9242-556e-400e-9e45-3207ee584c75)
 
->systemctl list-dep tab
+>systemctl list-dep tab (also work for file name and folder names with Tab+Tab+Tab)
+
 ![image](https://github.com/user-attachments/assets/abbdeebf-be46-4268-b22d-8e50b9d878a1)
+
+## Files and Directories
+### Files and folder access & reading attributes
+
+>ls -a -l /any_dir/next
+>ls -alh (h for human readable format)
+>ls -rtl
+Get help for other functions
+>ls --help
+
+### File system
+* File system tree
+file folder accessed through absolute and relative paths
+>
 
 
 
